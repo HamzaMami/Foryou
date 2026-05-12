@@ -5,11 +5,9 @@ gestionstocks-frontend/.angular/
 gestionstocks-frontend/.vscode/
 gestionstocks-frontend/.DS_Store
 
-# Frontend Build Artifacts
-gestionstocks-frontend/**/*.js
-gestionstocks-frontend/**/*.js.map
-gestionstocks-frontend/**/*.ngfactory.js
-gestionstocks-frontend/**/*.ngfactory.js.map
+# Frontend Build Artifacts (dist only)
+gestionstocks-frontend/dist/**/*.js
+gestionstocks-frontend/dist/**/*.js.map
 
 # Angular Cache
 gestionstocks-frontend/.cache/

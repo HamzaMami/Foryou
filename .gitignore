@@ -1,0 +1,81 @@
+# Frontend Dependencies
+gestionstocks-frontend/node_modules/
+gestionstocks-frontend/dist/
+gestionstocks-frontend/.angular/
+gestionstocks-frontend/.vscode/
+gestionstocks-frontend/.DS_Store
+
+# Frontend Build Artifacts
+gestionstocks-frontend/**/*.js
+gestionstocks-frontend/**/*.js.map
+gestionstocks-frontend/**/*.ngfactory.js
+gestionstocks-frontend/**/*.ngfactory.js.map
+
+# Angular Cache
+gestionstocks-frontend/.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backend
+gestionstocks-backend/target/
+gestionstocks-backend/.classpath
+gestionstocks-backend/.project
+gestionstocks-backend/.settings/
+gestionstocks-backend/.vscode/
+gestionstocks-backend/.idea/
+gestionstocks-backend/*.iml
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Gradle
+.gradle/
+build/
+.gradletasknamecache
+
+# Log Files
+*.log
+*.log.*
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencies Lock Files (Optional - uncomment if using lock files)
+# gestionstocks-frontend/package-lock.json
+
+# IDE Specific
+*.code-workspace
